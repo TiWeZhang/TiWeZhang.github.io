@@ -5,6 +5,8 @@
   $theme: '{{ site.theme_mode }}'
 );
 
+@use 'blog-fonts';
+
 /* prettier-ignore */
 @use 'main
 {%- if jekyll.environment == 'production' -%}
@@ -14,15 +16,12 @@
 
 /* append your custom style below */
 
-/* 文章正文：英文 Arial，中文宋体 */
+/* 文章正文：Liberation Serif + 思源宋体 Light */
 article > .content {
-  font-family: "Liberation Serif",
-    "Source Han Serif SC Light",
-    "Source Han Serif CN Light",
-    "思源宋体 Light", serif;
+  font-family: "Blog Liberation Serif", "Blog Han Serif", serif;
   font-size: 13pt;
   line-height: 19.5pt;
-  font-weight: 400;
+  font-weight: 300;
 }
 
 /* 确保段落、列表和表格继承正文设置；代码块仍保留等宽字体 */
@@ -30,17 +29,13 @@ article > .content :is(p, li, blockquote, td, th, figcaption) {
   font-family: inherit;
 }
 
-/* 正文各级标题：英文 Arial，中文黑体 */
+/* 正文各级标题：Liberation Serif + 思源宋体 Medium */
 #sidebar .site-title,
 #topbar-title,
 article > header h1,
 article > .content :is(h1, h2, h3, h4, h5, h6) {
-  font-family: "Liberation Serif",
-    "Source Han Serif SC Medium",
-    "Source Han Serif CN Medium",
-    "思源宋体 Medium", serif;
-
-    font-weight: 600;
+  font-family: "Blog Liberation Serif", "Blog Han Serif", serif;
+  font-weight: 500;
 }
 
 /* 正文段落与列表项间距 */
@@ -82,27 +77,16 @@ article > .content {
 /* 首页文章列表：标题 */
 #post-list .card-title,
 #post-list .card-title a {
-  font-family:
-    "Liberation Serif",
-    "Source Han Serif SC Medium",
-    "Source Han Serif CN Medium",
-    "思源宋体 Medium",
-    serif;
-
-  font-weight: 600;
+  font-family: "Blog Liberation Serif", "Blog Han Serif", serif;
+  font-weight: 500;
 }
 
 /* 首页文章列表：摘要正文 */
 #post-list .card-text,
 #post-list .card-text p {
-  font-family:
-    "Liberation Serif",
-    "Source Han Serif SC Light",
-    "Source Han Serif CN Light",
-    "思源宋体 Light",
-    serif;
+  font-family: "Blog Liberation Serif", "Blog Han Serif", serif;
 
   font-size: 11pt;
   line-height: 15pt;
-  font-weight: 400;
+  font-weight: 300;
 }
